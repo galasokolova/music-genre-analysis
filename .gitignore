@@ -1,4 +1,4 @@
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
 
@@ -7,10 +7,10 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Jupyter Notebook checkpoints
+# Jupyter temporary files
 .ipynb_checkpoints/
 
-# IDE settings
+# IDE configuration
 .vscode/
 .idea/
 
@@ -20,3 +20,9 @@ __pycache__/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Unused dataset
+data/original.csv
+
+# Generated datasets
+outputs/*.csv
