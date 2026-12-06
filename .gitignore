@@ -26,3 +26,4 @@ data/original.csv
 
 # Generated datasets
 outputs/*.csv
+data/spotify_cleaned.csv
